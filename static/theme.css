@@ -450,3 +450,13 @@ em, i {
     font-family: 'Lato', 'Roboto', -apple-system, BlinkMacSystemFont, Arial, sans-serif !important;
     font-weight: normal !important;
 }
+
+dl dt {
+    margin-top: 1rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+dl dd {
+    margin: 0.15rem 0;
+}
