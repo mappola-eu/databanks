@@ -886,7 +886,7 @@ class VerseLayouts(db.Model):
 
 class SiteAbbreviations(db.Model):
     id = db.Column(db.Integer(), primary_key=True)
-    abbreviation = db.Column(db.String(30))
+    abbreviation = db.Column(db.String(50))
     description = db.Column(db.Text)
     enum_lod = db.Column(db.String(150))
 
