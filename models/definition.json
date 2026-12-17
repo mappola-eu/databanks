@@ -483,6 +483,11 @@
                                     }
                                 },
                                 {
+                                    "column": "obj#get_province()",
+                                    "label": "Province",
+                                    "type": "call"
+                                },
+                                {
                                     "column": "find_comment",
                                     "label": "Find Context",
                                     "type": "text"

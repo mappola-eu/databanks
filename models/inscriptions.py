@@ -268,6 +268,12 @@ class Inscriptions(db.Model):
         else:
             return "MPL?????"
 
+    def get_province(self):
+        if self.place and self.place.province:
+            return self.place.province.title
+        
+        return "n/a"
+
     def text_diplomatic(self):
         base = self.text_diplomatic_cached
         base = base.replace("U", "V")
