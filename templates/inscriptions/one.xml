@@ -73,6 +73,14 @@
                                         url_for('resource.show', name='CarmenReadingSigns', id=crs.id, _external=True) }}">{{ crs.title }}</rs>
                                     {% endfor %}
 
+                                    {% if vl.scriptio_continua_in_verse_part %}
+                                    <rs type="execution">Scriptio Continua in verse part</rs>
+                                    {% endif %}
+
+                                    {% if vl.abbreviations_in_verse_part %}
+                                    <rs type="execution">Abbreviations in verse part</rs>
+                                    {% endif %}
+
                                     {% endfor %}
                                 </layout>
                             </layoutDesc>

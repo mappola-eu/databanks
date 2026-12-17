@@ -167,6 +167,8 @@ def _apply_basic_text_filters(query):
 
 
 def _apply_advanced_filters(query, places, places_subquery):
+    if 'trismegistos_nr' in request.values.keys() and (trismegistos_nr := request.values.get('trismegistos_nr')) != '':
+        query = query.filter(Inscriptions.trismegistos_nr == trismegistos_nr)
 
     if 'find_place' in request.values.keys() and (find_place := request.values.get('find_place')) != '':
         places = places.filter(Places.id == find_place)
